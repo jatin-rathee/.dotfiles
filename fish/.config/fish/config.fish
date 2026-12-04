@@ -4,12 +4,13 @@ set fish_greeting # disable fish greeting
 set -U LANG en_US.UTF-8
 set -U LC_ALL en_US.UTF-8
 
-set -U GOPATH (go env GOPATH)
-set -Ux PYENV_ROOT $HOME/.pyenv
+# set -U GOPATH (go env GOPATH)
+# set -Ux PYENV_ROOT $HOME/.pyenv
 set -Ux PNPM_HOME $HOME/.local/share/pnpm
 set -Ux NODE_PATH $HOME/.nvm/versions/node/v18.18.0/bin/node
 #set -Ux NODE_OPTIONS --openssl-legacy-provider
 set -U EDITOR nvim
+set -x DOCKER_HOST "unix://$HOME/.colima/default/docker.sock"
 
 # added stuff to PATH
 
@@ -38,10 +39,10 @@ switch (uname)
 end
 
 fish_add_path $PNPM_HOME
-fish_add_path $GOPATH/bin
+# fish_add_path $GOPATH/bin
 fish_add_path $HOME/.config/bin
 fish_add_path $HOME/.nvm/versions/node/v18.18.0/bin
-fish_add_path $HOME/.pyenv/shims
+# fish_add_path $HOME/.pyenv/shims
 fish_add_path $HOME/.cargo/bin
 
 # init prompt, z and pyenv
@@ -74,6 +75,12 @@ source ~/.config/fish/tokens.fish
 # abbr's 
 abbr tn "tmux new -s (pwd | sed 's/.*\///g')"
 
+# rbenv 
+status --is-interactive; and rbenv init - fish | source
+set -x LDFLAGS "-L$(brew --prefix openssl)/lib -L$(brew --prefix readline)/lib -L$(brew --prefix libyaml)/lib -L$(brew --prefix gmp)/lib"
+set -x CPPFLAGS "-I$(brew --prefix openssl)/include -I$(brew --prefix readline)/include -I$(brew --prefix libyaml)/include -I$(brew --prefix gmp)/include"
+
+
 switch (uname)
   case Linux
     # commands for Linux go here
@@ -84,3 +91,7 @@ switch (uname)
         end
     end
 end
+
+
+# Added by Antigravity CLI installer
+set -gx PATH "/Users/jatin/.local/bin" $PATH

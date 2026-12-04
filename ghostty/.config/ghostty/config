@@ -1,0 +1,69 @@
+theme = dracula
+
+font-family = "JetBrainsMono Nerd Font"
+font-size = 12
+font-feature = -liga
+font-thicken = true
+
+cursor-style = block
+
+macos-titlebar-style = hidden
+window-padding-x = 15
+window-padding-y = 15
+background-blur = true
+background-opacity = 0.55
+
+# <-- keybinds -->
+
+# Spawn a new instance
+keybind = ctrl+n=new_window
+
+# TMUX key bindings
+keybind = cmd+,=text:\x02\x2c
+keybind = cmd+k=text:\x02\x73
+
+# Select window 1-9
+keybind = cmd+1=text:\x02\x31
+keybind = cmd+2=text:\x02\x32
+keybind = cmd+3=text:\x02\x33
+keybind = cmd+4=text:\x02\x34
+keybind = cmd+5=text:\x02\x35
+keybind = cmd+6=text:\x02\x36
+keybind = cmd+7=text:\x02\x37
+keybind = cmd+8=text:\x02\x38
+keybind = cmd+9=text:\x02\x39
+
+# Switch to last tmux session
+keybind = cmd+l=text:\x02\x4c
+
+# Change to the previous tmux window
+keybind = cmd+[=text:\x02\x5b
+keybind = cmd+shift+[=text:\x02\x70
+
+# Split the current pane
+keybind = cmd+n=text:\x02\x22
+keybind = cmd+shift+n=text:\x02\x25
+
+# Detach the current tmux client
+# keybind = cmd+q=new_window
+
+# Change to the next tmux window
+keybind = cmd+shift+]=text:\x02\x6e
+
+# Save in Neovim
+keybind = cmd+s=text:\x1b\x3a\x77\x0a
+
+# Create a new tmux window
+keybind = cmd+t=text:\x02\x63
+
+# Break the current tmux pane out of the tmux window
+keybind = cmd+shift+t=text:\x02\x21
+
+# Kill the current tmux pane
+keybind = cmd+w=text:\x02\x78
+
+# Toggle the zoom state of the current tmux pane
+keybind = cmd+z=text:\x02\x7a
+
+# Custom tmux binding
+keybind = cmd+j=text:\x02\x54

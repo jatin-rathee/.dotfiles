@@ -279,4 +279,4 @@ alias tsrec="sudo tailscale file get ."
 # +------------+
 
 alias wcl="wc -l"
-alias c="code ."
+alias c="code-insiders ."
