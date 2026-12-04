@@ -1,7 +1,7 @@
 [character]
-success_symbol = "[](black)"
-error_symbol = "[](red)"
-vicmd_symbol = "[](black)"
+success_symbol = "[](#50fa7b bold)"
+error_symbol = "[](#ff5555 bold)"
+vicmd_symbol = "[](#bd93f9 bold)"
 
 [directory]
 style = "blue bold"

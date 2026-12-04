@@ -22,7 +22,15 @@ keybind = ctrl+n=new_window
 keybind = cmd+,=text:\x02\x2c
 keybind = cmd+k=text:\x02\x73
 
-# Select window 1-9
+# Select tmux window 1-9 (unbind Ghostty's default digit_1..8 goto_tab bindings)
+keybind = cmd+digit_1=unbind
+keybind = cmd+digit_2=unbind
+keybind = cmd+digit_3=unbind
+keybind = cmd+digit_4=unbind
+keybind = cmd+digit_5=unbind
+keybind = cmd+digit_6=unbind
+keybind = cmd+digit_7=unbind
+keybind = cmd+digit_8=unbind
 keybind = cmd+1=text:\x02\x31
 keybind = cmd+2=text:\x02\x32
 keybind = cmd+3=text:\x02\x33
@@ -67,3 +75,6 @@ keybind = cmd+z=text:\x02\x7a
 
 # Custom tmux binding
 keybind = cmd+j=text:\x02\x54
+
+# Open Fish history search (sends Ctrl-R)
+keybind = cmd+y=text:\x12
