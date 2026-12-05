@@ -47,3 +47,6 @@ if status is-interactive
     source ~/.config/fish/aliases
     test -r ~/.config/fish/tokens.fish; and source ~/.config/fish/tokens.fish
 end
+
+# Machine-specific settings live in local.fish (gitignored, optional)
+test -r ~/.config/fish/local.fish; and source ~/.config/fish/local.fish
