@@ -1,5 +1,6 @@
 [tools]
 node = "24"
+"npm:ccstatusline" = "latest"
 ruby = "3.3.5"
 
 [settings]
