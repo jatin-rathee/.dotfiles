@@ -54,3 +54,6 @@ end
 
 # Machine-specific settings live in local.fish (gitignored, optional)
 test -r ~/.config/fish/local.fish; and source ~/.config/fish/local.fish
+
+# GitHub Packages auth for @razorpay/* (.npmrc reads ${GITHUB_ACCESS_TOKEN}); gh keeps this token fresh
+set -gx GITHUB_ACCESS_TOKEN (gh auth token -u jatinrathee 2>/dev/null)
