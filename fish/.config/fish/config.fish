@@ -15,10 +15,11 @@ set -gx FZF_DEFAULT_OPTS "--tmux=center,80%,60% --height=60% --layout=reverse --
 set -gx FZF_CTRL_T_OPTS "--border-label=' Files ' --preview 'bat -n --color=always --line-range :200 {}'"
 set -gx FZF_CTRL_R_OPTS "--border-label=' History ' --prompt='❯ '"
 
-# PATH (append Homebrew so mise tool paths added in vendor_conf.d take precedence)
+# PATH: Homebrew goes into $PATH itself (-P), not fish_user_paths, which always
+# outranks $PATH and would shadow mise. mise activate below then prepends its tools.
 switch (uname)
     case Darwin
-        fish_add_path -ga /opt/homebrew/bin /opt/homebrew/sbin
+        fish_add_path -gP /opt/homebrew/bin /opt/homebrew/sbin
 end
 
 fish_add_path -g \
