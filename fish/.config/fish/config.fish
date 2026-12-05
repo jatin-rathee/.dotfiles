@@ -29,6 +29,9 @@ fish_add_path -g \
     "$HOME/.local/bin"
 
 if status is-interactive
+    # Syntax colors (sets globals, shadowing any stale universal fish_color_*)
+    fish_config theme choose "Dracula Official"
+
     # Prompt, directory jumper, fuzzy finder, history, runtime manager
     # Activate mise after PATH setup so managed runtimes precede Homebrew binaries.
     mise activate fish | source
