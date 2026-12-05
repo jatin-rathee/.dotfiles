@@ -6,6 +6,7 @@ font-feature = -liga
 font-thicken = true
 
 cursor-style = block
+shell-integration-features = no-cursor
 
 macos-titlebar-style = hidden
 window-padding-x = 15
