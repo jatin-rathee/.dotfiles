@@ -79,3 +79,13 @@ keybind = cmd+j=text:\x02\x54
 
 # Open Fish history search (sends Ctrl-R)
 keybind = cmd+y=text:\x12
+
+# Neovim VS Code shortcuts: Cmd+key -> Meta (ESC key), mapped in nvim/lua/config/keymaps.lua
+keybind = cmd+p=text:\x1bp
+keybind = cmd+shift+p=text:\x1bC
+keybind = cmd+shift+f=text:\x1bF
+keybind = cmd+b=text:\x1bb
+keybind = cmd+/=text:\x1b/
+keybind = cmd+d=text:\x1bd
+keybind = cmd+shift+g=text:\x1bG
+keybind = cmd+.=text:\x1b.
